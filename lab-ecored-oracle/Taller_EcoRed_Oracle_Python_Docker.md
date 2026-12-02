@@ -162,7 +162,9 @@ WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 
 ### Paso 2.1. Clonar el repositorio
 
-En PowerShell (terminal de VS Code), una vez publicado por el docente:
+<img width="851" height="404" alt="image" src="https://github.com/user-attachments/assets/e6649768-635b-43f4-a6f8-31ebdbc9500d" />
+
+En PowerShell (terminal de VS Code), una vez publicado por el docente se ejecuto el siguiente codigo:
 
 ```powershell
 git clone https://github.com/adanbeltran/ecored-oracle.git
